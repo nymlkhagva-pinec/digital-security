@@ -43,7 +43,6 @@ const stats = [
   { value: '16', label: 'Слайд' },
   { value: '50', label: 'Асуулт' },
   { value: '6', label: 'Сэдэв' },
-  { value: '9', label: 'Знаг' },
 ];
 
 export default function LandingPage() {
@@ -77,7 +76,7 @@ export default function LandingPage() {
 
         <p className="text-sm sm:text-lg text-gray-600 dark:text-gray-300 leading-relaxed px-2">
           Дижитал дэлхийд өөрийгөө хэрхэн хамгаалах вэ? Фишинг, вирус, нууц үг, 2FA, VPN, геотаг зэрэг
-          талаар тоглоомтой сурцагائية. Нууцлал хамгаалагдсан, мэдээлэл цуглуулагддаггүй.
+         зүйлсийн талаар тоглоомоор сурцгаая. Нууцлал хамгаалагдсан, мэдээлэл цуглуулагддаггүй.
         </p>
 
         {/* Start Button */}
@@ -96,7 +95,7 @@ export default function LandingPage() {
       </div>
 
       {/* Stats */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 w-full max-w-3xl mt-8 sm:mt-12 animate-slide-up">
+      <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4 w-full max-w-3xl mt-8 sm:mt-12 animate-slide-up">
         {stats.map((stat) => (
           <Card key={stat.label} variant="outlined" padding="sm" className="text-center">
             <CardContent>
@@ -110,7 +109,7 @@ export default function LandingPage() {
       {/* Features Preview */}
       <section className="mt-10 sm:mt-16 w-full max-w-5xl animate-slide-up" aria-labelledby="features-heading">
         <h2 id="features-heading" className="text-xl sm:text-2xl font-bold text-center text-gray-900 dark:text-gray-100 mb-5 sm:mb-8">
-          Үндсэн чиншүүд
+          Үндсэн  горимууд
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
           {features.map((feature) => (

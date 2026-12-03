@@ -9,8 +9,8 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$favicon$2e$ico
 ;
 const __TURBOPACK__default__export__ = {
     src: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$favicon$2e$ico__$28$static__in__ecmascript$2c$__tag__client$29$__["default"],
-    width: 48,
-    height: 48
+    width: 46,
+    height: 42
 };
 }),"[project]/src/app/quiz/page.tsx [app-rsc] (client reference proxy)",((__turbopack_context__) => {
 
@@ -43,7 +43,7 @@ var mod = __turbopack_context__.x("next/dist/shared/lib/no-fallback-error.extern
 module.exports = mod;
 }),"[project]/src/app/favicon.ico (static in ecmascript, tag client)",((__turbopack_context__) => {
 
-__turbopack_context__.v("/_next/static/media/favicon.117ezoe8m31dk.ico" + (globalThis["NEXT_CLIENT_ASSET_SUFFIX"] || ''));}),"[project]/src/app/quiz/page.tsx [app-rsc] (ecmascript, Next.js Server Component)",(function(__turbopack_context__){
+__turbopack_context__.v("/_next/static/media/favicon.3i_ezrtlnf_zt.ico" + (globalThis["NEXT_CLIENT_ASSET_SUFFIX"] || ''));}),"[project]/src/app/quiz/page.tsx [app-rsc] (ecmascript, Next.js Server Component)",(function(__turbopack_context__){
 
 __turbopack_context__.n(__turbopack_context__.i("[project]/src/app/quiz/page.tsx [app-rsc] (ecmascript)"));
 })];

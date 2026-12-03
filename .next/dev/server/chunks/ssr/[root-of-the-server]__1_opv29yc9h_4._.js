@@ -28,8 +28,8 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$favicon$2e$ico
 ;
 const __TURBOPACK__default__export__ = {
     src: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$favicon$2e$ico__$28$static__in__ecmascript$2c$__tag__client$29$__["default"],
-    width: 48,
-    height: 48
+    width: 46,
+    height: 42
 };
 })]})(),"[externals]/next/dist/server/app-render/module-loading/track-module-loading.external.js [external] (next/dist/server/app-render/module-loading/track-module-loading.external.js, cjs)",((__turbopack_context__, module, exports) => {
 
@@ -46,6 +46,6 @@ module.exports = mod;
 __turbopack_context__.n(__turbopack_context__.i("[project]/src/app/dashboard/page.tsx [app-rsc] (ecmascript)"));
 }),"[project]/src/app/favicon.ico (static in ecmascript, tag client)",((__turbopack_context__) => {
 
-__turbopack_context__.v("/_next/static/media/favicon.117ezoe8m31dk.ico" + (globalThis["NEXT_CLIENT_ASSET_SUFFIX"] || ''));})];
+__turbopack_context__.v("/_next/static/media/favicon.3i_ezrtlnf_zt.ico" + (globalThis["NEXT_CLIENT_ASSET_SUFFIX"] || ''));})];
 
 //# sourceMappingURL=%5Broot-of-the-server%5D__1_opv29yc9h_4._.js.map

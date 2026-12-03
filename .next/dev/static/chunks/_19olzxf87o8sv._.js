@@ -118,20 +118,16 @@ const stats = [
     {
         value: '6',
         label: 'Сэдэв'
-    },
-    {
-        value: '9',
-        label: 'Знаг'
     }
 ];
 function LandingPage() {
     _s();
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(10);
-    if ($[0] !== "d5a161a57e0734d158b97d0187a8c0839e56a547bfe82dabeafd8359fcac57b3") {
+    if ($[0] !== "5ab35a13a217ad62549621a00f53a773cc476df279172236a92ae008fb313f91") {
         for(let $i = 0; $i < 10; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "d5a161a57e0734d158b97d0187a8c0839e56a547bfe82dabeafd8359fcac57b3";
+        $[0] = "5ab35a13a217ad62549621a00f53a773cc476df279172236a92ae008fb313f91";
     }
     const { isLoaded } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$hooks$2f$useStorage$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useStorage"])();
     if (!isLoaded) {
@@ -143,12 +139,12 @@ function LandingPage() {
                     className: "animate-spin rounded-full h-12 w-12 border-4 border-primary border-t-transparent"
                 }, void 0, false, {
                     fileName: "[project]/src/app/page.tsx",
-                    lineNumber: 62,
+                    lineNumber: 59,
                     columnNumber: 75
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/page.tsx",
-                lineNumber: 62,
+                lineNumber: 59,
                 columnNumber: 12
             }, this);
             $[1] = t0;
@@ -166,12 +162,12 @@ function LandingPage() {
                 "aria-hidden": "true"
             }, void 0, false, {
                 fileName: "[project]/src/app/page.tsx",
-                lineNumber: 71,
+                lineNumber: 68,
                 columnNumber: 126
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/app/page.tsx",
-            lineNumber: 71,
+            lineNumber: 68,
             columnNumber: 10
         }, this);
         $[2] = t0;
@@ -193,7 +189,7 @@ function LandingPage() {
                             children: "Кибер Аюулгүй Байдал"
                         }, void 0, false, {
                             fileName: "[project]/src/app/page.tsx",
-                            lineNumber: 79,
+                            lineNumber: 76,
                             columnNumber: 155
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -201,27 +197,27 @@ function LandingPage() {
                             children: "7-8-р ангийн сурагчдад зориулсан"
                         }, void 0, false, {
                             fileName: "[project]/src/app/page.tsx",
-                            lineNumber: 79,
+                            lineNumber: 76,
                             columnNumber: 286
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/page.tsx",
-                    lineNumber: 79,
+                    lineNumber: 76,
                     columnNumber: 113
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/page.tsx",
-            lineNumber: 79,
+            lineNumber: 76,
             columnNumber: 10
         }, this);
         t2 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
             className: "text-sm sm:text-lg text-gray-600 dark:text-gray-300 leading-relaxed px-2",
-            children: "Дижитал дэлхийд өөрийгөө хэрхэн хамгаалах вэ? Фишинг, вирус, нууц үг, 2FA, VPN, геотаг зэрэг талаар тоглоомтой сурцагائية. Нууцлал хамгаалагдсан, мэдээлэл цуглуулагддаггүй."
+            children: "Дижитал дэлхийд өөрийгөө хэрхэн хамгаалах вэ? Фишинг, вирус, нууц үг, 2FA, VPN, геотаг зэрэг зүйлсийн талаар тоглоомоор сурцгаая. Нууцлал хамгаалагдсан, мэдээлэл цуглуулагддаггүй."
         }, void 0, false, {
             fileName: "[project]/src/app/page.tsx",
-            lineNumber: 80,
+            lineNumber: 77,
             columnNumber: 10
         }, this);
         $[3] = t1;
@@ -244,18 +240,18 @@ function LandingPage() {
                         children: " →"
                     }, void 0, false, {
                         fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 89,
+                        lineNumber: 86,
                         columnNumber: 134
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/page.tsx",
-                lineNumber: 89,
+                lineNumber: 86,
                 columnNumber: 34
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/app/page.tsx",
-            lineNumber: 89,
+            lineNumber: 86,
             columnNumber: 10
         }, this);
         $[5] = t3;
@@ -278,20 +274,20 @@ function LandingPage() {
                             "aria-hidden": "true"
                         }, void 0, false, {
                             fileName: "[project]/src/app/page.tsx",
-                            lineNumber: 96,
+                            lineNumber: 93,
                             columnNumber: 212
                         }, this),
                         "Нууцлал хамгаалагдсан. Мэдээлэл цуглуулагддаггүй. Зөвхөн localStorage ашигладаг."
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/page.tsx",
-                    lineNumber: 96,
+                    lineNumber: 93,
                     columnNumber: 95
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/page.tsx",
-            lineNumber: 96,
+            lineNumber: 93,
             columnNumber: 10
         }, this);
         $[6] = t4;
@@ -301,11 +297,11 @@ function LandingPage() {
     let t5;
     if ($[7] === Symbol.for("react.memo_cache_sentinel")) {
         t5 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 w-full max-w-3xl mt-8 sm:mt-12 animate-slide-up",
+            className: "grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4 w-full max-w-3xl mt-8 sm:mt-12 animate-slide-up",
             children: stats.map(_LandingPageStatsMap)
         }, void 0, false, {
             fileName: "[project]/src/app/page.tsx",
-            lineNumber: 103,
+            lineNumber: 100,
             columnNumber: 10
         }, this);
         $[7] = t5;
@@ -317,10 +313,10 @@ function LandingPage() {
         t6 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
             id: "features-heading",
             className: "text-xl sm:text-2xl font-bold text-center text-gray-900 dark:text-gray-100 mb-5 sm:mb-8",
-            children: "Үндсэн чиншүүд"
+            children: "Үндсэн  горимууд"
         }, void 0, false, {
             fileName: "[project]/src/app/page.tsx",
-            lineNumber: 110,
+            lineNumber: 107,
             columnNumber: 10
         }, this);
         $[8] = t6;
@@ -344,19 +340,19 @@ function LandingPage() {
                             children: features.map(_LandingPageFeaturesMap)
                         }, void 0, false, {
                             fileName: "[project]/src/app/page.tsx",
-                            lineNumber: 117,
+                            lineNumber: 114,
                             columnNumber: 237
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/page.tsx",
-                    lineNumber: 117,
+                    lineNumber: 114,
                     columnNumber: 128
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/page.tsx",
-            lineNumber: 117,
+            lineNumber: 114,
             columnNumber: 10
         }, this);
         $[9] = t7;
@@ -390,12 +386,12 @@ function _LandingPageFeaturesMap(feature) {
                             "aria-hidden": "true"
                         }, void 0, false, {
                             fileName: "[project]/src/app/page.tsx",
-                            lineNumber: 125,
+                            lineNumber: 122,
                             columnNumber: 457
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 125,
+                        lineNumber: 122,
                         columnNumber: 264
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -403,7 +399,7 @@ function _LandingPageFeaturesMap(feature) {
                         children: feature.name
                     }, void 0, false, {
                         fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 125,
+                        lineNumber: 122,
                         columnNumber: 545
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -411,23 +407,23 @@ function _LandingPageFeaturesMap(feature) {
                         children: feature.description
                     }, void 0, false, {
                         fileName: "[project]/src/app/page.tsx",
-                        lineNumber: 125,
+                        lineNumber: 122,
                         columnNumber: 663
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/page.tsx",
-                lineNumber: 125,
+                lineNumber: 122,
                 columnNumber: 218
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/app/page.tsx",
-            lineNumber: 125,
+            lineNumber: 122,
             columnNumber: 73
         }, this)
     }, feature.name, false, {
         fileName: "[project]/src/app/page.tsx",
-        lineNumber: 125,
+        lineNumber: 122,
         columnNumber: 10
     }, this);
 }
@@ -443,7 +439,7 @@ function _LandingPageStatsMap(stat) {
                     children: stat.value
                 }, void 0, false, {
                     fileName: "[project]/src/app/page.tsx",
-                    lineNumber: 128,
+                    lineNumber: 125,
                     columnNumber: 102
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -451,18 +447,18 @@ function _LandingPageStatsMap(stat) {
                     children: stat.label
                 }, void 0, false, {
                     fileName: "[project]/src/app/page.tsx",
-                    lineNumber: 128,
+                    lineNumber: 125,
                     columnNumber: 177
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/page.tsx",
-            lineNumber: 128,
+            lineNumber: 125,
             columnNumber: 89
         }, this)
     }, stat.label, false, {
         fileName: "[project]/src/app/page.tsx",
-        lineNumber: 128,
+        lineNumber: 125,
         columnNumber: 10
     }, this);
 }

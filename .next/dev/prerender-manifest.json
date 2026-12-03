@@ -1,6 +1,31 @@
 {
   "version": 4,
-  "routes": {},
-  "dynamicRoutes": {},
+  "routes": {
+    "/quiz/[section]": {},
+    "/quiz/section1": {},
+    "/quiz/section2": {},
+    "/quiz/section3": {},
+    "/quiz/section4": {},
+    "/quiz/section5": {},
+    "/quiz/section6": {}
+  },
+  "dynamicRoutes": {
+    "/quiz/[section]": {
+      "dataRoute": null,
+      "dataRouteRegex": null,
+      "fallback": "/quiz/[section]/page",
+      "fallbackRevalidate": false,
+      "fallbackRootParams": [],
+      "fallbackRouteParams": [
+        {
+          "paramName": "section",
+          "paramType": "dynamic"
+        }
+      ],
+      "fallbackSourceRoute": "/quiz/[section]",
+      "routeRegex": "^\\/quiz\\/([^/]+?)(?:\\/)?$",
+      "allowHeader": []
+    }
+  },
   "notFoundRoutes": []
 }

@@ -42,11 +42,11 @@ const SECTION_COUNT = 6;
 function FinalQuizPage() {
     _s();
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(69);
-    if ($[0] !== "e6daf23de2f0ce453b9c78c02b82950352d75622659d998f9bf587a994bfa6d1") {
+    if ($[0] !== "e34339fde8bc53bbe9cb0f3d30ae486810f9896e7125b54278fd784641d3b8e2") {
         for(let $i = 0; $i < 69; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "e6daf23de2f0ce453b9c78c02b82950352d75622659d998f9bf587a994bfa6d1";
+        $[0] = "e34339fde8bc53bbe9cb0f3d30ae486810f9896e7125b54278fd784641d3b8e2";
     }
     const { loadQuestions, questions, currentIndex, answers, isSubmitted, showFeedback, missedOnly, goToNext, goToPrevious, submitQuiz, retryMissed, resetQuiz, setAnswer, score, total, percentage, sectionBreakdown } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$hooks$2f$useQuiz$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useQuiz"])();
     const { storage, setFinalScore, isLoaded: storageLoaded } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$hooks$2f$useStorage$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useStorage"])();
@@ -173,7 +173,7 @@ function FinalQuizPage() {
                             lineNumber: 144,
                             columnNumber: 147
                         }, this),
-                        "Викторины жагсаалт"
+                        "Шалгууруудын жагсаалт"
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/quiz/final/page.tsx",
@@ -193,7 +193,7 @@ function FinalQuizPage() {
         if ($[14] !== answers || $[15] !== handleRetryAll || $[16] !== handleRetryMissed || $[17] !== percentage || $[18] !== questions || $[19] !== score || $[20] !== sectionBreakdown || $[21] !== showRetryMissed || $[22] !== total) {
             t6 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$quiz$2f$ResultsSummary$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["ResultsSummary"], {
                 sectionId: "final",
-                sectionTitle: "\u0425\u0430\u043B\u044C\u0433\u0430\u0441 \u0432\u0438\u043A\u0442\u043E\u0440\u0438\u043D",
+                sectionTitle: "\u0425\u043E\u043B\u044C\u043C\u043E\u0433 \u0448\u0430\u043B\u0433\u0443\u0443\u0440",
                 score: score,
                 total: total,
                 percentage: percentage,
@@ -323,7 +323,7 @@ function FinalQuizPage() {
                     lineNumber: 186,
                     columnNumber: 94
                 }, this),
-                "Викторины жагсаалт"
+                "Шалгууруудын жагсаалт"
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/quiz/final/page.tsx",
@@ -406,7 +406,7 @@ function FinalQuizPage() {
     let t11;
     if ($[36] !== progress || $[37] !== questions.length || $[38] !== t10 || $[39] !== t9) {
         t11 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$quiz$2f$QuizHeader$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["QuizHeader"], {
-            sectionTitle: "\u0425\u0430\u043B\u044C\u0433\u0430\u0441 \u0432\u0438\u043A\u0442\u043E\u0440\u0438\u043D",
+            sectionTitle: "\u0425\u043E\u043B\u044C\u043C\u043E\u0433 \u0448\u0430\u043B\u0433\u0443\u0443\u0440",
             currentQuestion: t9,
             totalQuestions: questions.length,
             progress: progress,
@@ -531,7 +531,7 @@ function FinalQuizPage() {
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 className: "font-medium text-gray-900 dark:text-gray-100",
-                                children: "Хальгас викторин"
+                                children: "Хольмог шалгуур"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/quiz/final/page.tsx",
                                 lineNumber: 282,
@@ -546,7 +546,7 @@ function FinalQuizPage() {
                             }, void 0, true, {
                                 fileName: "[project]/src/app/quiz/final/page.tsx",
                                 lineNumber: 282,
-                                columnNumber: 276
+                                columnNumber: 275
                             }, this)
                         ]
                     }, void 0, true, {
@@ -1825,11 +1825,11 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$P
 ;
 function QuizHeader(t0) {
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(25);
-    if ($[0] !== "86cbcc867c0b2dd3dde6264f36e0d2dcd2e6b113abc66ad1774e74db3c7227a6") {
+    if ($[0] !== "f7f01612b274da87363cb33a0d836fa4ab0ab7548458da0b6eae4d884a208730") {
         for(let $i = 0; $i < 25; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "86cbcc867c0b2dd3dde6264f36e0d2dcd2e6b113abc66ad1774e74db3c7227a6";
+        $[0] = "f7f01612b274da87363cb33a0d836fa4ab0ab7548458da0b6eae4d884a208730";
     }
     const { sectionTitle, currentQuestion, totalQuestions, progress, score, showTarget } = t0;
     let t1;
@@ -1861,7 +1861,7 @@ function QuizHeader(t0) {
                     columnNumber: 86
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                    children: "Хальгас викторин"
+                    children: "Хальгас шалгуур"
                 }, void 0, false, {
                     fileName: "[project]/src/components/quiz/QuizHeader.tsx",
                     lineNumber: 40,
@@ -2356,11 +2356,11 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$B
 ;
 function ResultsSummary(t0) {
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(78);
-    if ($[0] !== "920cfa6107dea0caa268b7563a14601a624f3dc3798e771dcc6ad802815386cc") {
+    if ($[0] !== "9dcc5e6d956738be61b08d58a690e9947158da690070551fb2c7630d6c920d45") {
         for(let $i = 0; $i < 78; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "920cfa6107dea0caa268b7563a14601a624f3dc3798e771dcc6ad802815386cc";
+        $[0] = "9dcc5e6d956738be61b08d58a690e9947158da690070551fb2c7630d6c920d45";
     }
     const { sectionId, sectionTitle, score, total, percentage, answers, questions, onRetryMissed, onRetryAll, onBackToList, missedOnly, sectionBreakdown } = t0;
     const passed = percentage >= 70;
@@ -2419,7 +2419,7 @@ function ResultsSummary(t0) {
     } else {
         t4 = $[7];
     }
-    const t5 = isFinal ? "\u0425\u0430\u043B\u044C\u0433\u0430\u0441 \u0432\u0438\u043A\u0442\u043E\u0440\u0438\u043D" : "\u0421\u044D\u0434\u044D\u0432\u0438\u0439\u043D \u0432\u0438\u043A\u0442\u043E\u0440\u0438\u043D";
+    const t5 = isFinal ? "\u0425\u0430\u043B\u044C\u0433\u0430\u0441 \u0448\u0430\u043B\u0433\u0443\u0443\u0440" : "\u0421\u044D\u0434\u044D\u0432\u0438\u0439\u043D \u0448\u0430\u043B\u0433\u0443\u0443\u0440";
     let t6;
     if ($[8] !== t5) {
         t6 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2850,7 +2850,7 @@ function ResultsSummary(t0) {
             className: "flex-1 sm:flex-none",
             children: [
                 t26,
-                "Викторины жагсаалт"
+                "Шалгууруудын жагсаалт"
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/quiz/ResultsSummary.tsx",

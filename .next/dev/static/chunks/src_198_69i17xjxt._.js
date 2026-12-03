@@ -398,7 +398,6 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$re
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$sparkles$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Sparkles$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/sparkles.mjs [app-client] (ecmascript) <export default as Sparkles>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$wrench$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Wrench$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/wrench.mjs [app-client] (ecmascript) <export default as Wrench>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$book$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Book$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/book.mjs [app-client] (ecmascript) <export default as Book>");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$award$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Award$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/award.mjs [app-client] (ecmascript) <export default as Award>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$right$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowRight$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/arrow-right.mjs [app-client] (ecmascript) <export default as ArrowRight>");
 ;
 var _s = __turbopack_context__.k.signature();
@@ -416,12 +415,12 @@ const navItems = [
     },
     {
         href: '/quiz',
-        label: 'Викторин',
+        label: 'Шалгуур',
         icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$target$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Target$3e$__["Target"]
     },
     {
         href: '/study',
-        label: 'Сургалт',
+        label: 'Сурах',
         icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$sparkles$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Sparkles$3e$__["Sparkles"]
     },
     {
@@ -431,23 +430,18 @@ const navItems = [
     },
     {
         href: '/glossary',
-        label: 'Товчоон',
+        label: 'Толь бичиг',
         icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$book$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Book$3e$__["Book"]
-    },
-    {
-        href: '/progress',
-        label: 'Эрдэмтэн',
-        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$award$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Award$3e$__["Award"]
     }
 ];
 function Header() {
     _s();
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(24);
-    if ($[0] !== "6a5ba2a6ac97ec3b1ec550c30f9054c247954f2f65bfb238408d662ae3bbcf48") {
+    if ($[0] !== "3c10df02a034321a0bfa3ba3af2d71b2cc9aa1829ea02de050e4d94586fcf434") {
         for(let $i = 0; $i < 24; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "6a5ba2a6ac97ec3b1ec550c30f9054c247954f2f65bfb238408d662ae3bbcf48";
+        $[0] = "3c10df02a034321a0bfa3ba3af2d71b2cc9aa1829ea02de050e4d94586fcf434";
     }
     const { storage, clearStorage } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$hooks$2f$useStorage$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useStorage"])();
     const [mobileMenuOpen, setMobileMenuOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
@@ -466,12 +460,12 @@ function Header() {
                         "aria-hidden": "true"
                     }, void 0, false, {
                         fileName: "[project]/src/components/layout/Header.tsx",
-                        lineNumber: 49,
+                        lineNumber: 45,
                         columnNumber: 227
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/layout/Header.tsx",
-                    lineNumber: 49,
+                    lineNumber: 45,
                     columnNumber: 147
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -479,13 +473,13 @@ function Header() {
                     children: "Кибер Аюулгүй Байдал"
                 }, void 0, false, {
                     fileName: "[project]/src/components/layout/Header.tsx",
-                    lineNumber: 49,
+                    lineNumber: 45,
                     columnNumber: 293
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/layout/Header.tsx",
-            lineNumber: 49,
+            lineNumber: 45,
             columnNumber: 10
         }, this);
         $[1] = t0;
@@ -499,7 +493,7 @@ function Header() {
             children: navItems.map(_HeaderNavItemsMap)
         }, void 0, false, {
             fileName: "[project]/src/components/layout/Header.tsx",
-            lineNumber: 56,
+            lineNumber: 52,
             columnNumber: 10
         }, this);
         $[2] = t1;
@@ -524,7 +518,7 @@ function Header() {
                             "aria-hidden": "true"
                         }, void 0, false, {
                             fileName: "[project]/src/components/layout/Header.tsx",
-                            lineNumber: 65,
+                            lineNumber: 61,
                             columnNumber: 259
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -532,13 +526,13 @@ function Header() {
                             children: storage.userName
                         }, void 0, false, {
                             fileName: "[project]/src/components/layout/Header.tsx",
-                            lineNumber: 65,
+                            lineNumber: 61,
                             columnNumber: 306
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/layout/Header.tsx",
-                    lineNumber: 63,
+                    lineNumber: 59,
                     columnNumber: 56
                 }, this),
                 userMenuOpen && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -556,14 +550,14 @@ function Header() {
                                     "aria-hidden": "true"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/layout/Header.tsx",
-                                    lineNumber: 67,
+                                    lineNumber: 63,
                                     columnNumber: 166
                                 }, this),
                                 "Нэр солих"
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/layout/Header.tsx",
-                            lineNumber: 65,
+                            lineNumber: 61,
                             columnNumber: 549
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -580,26 +574,26 @@ function Header() {
                                     "aria-hidden": "true"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/layout/Header.tsx",
-                                    lineNumber: 72,
+                                    lineNumber: 68,
                                     columnNumber: 153
                                 }, this),
                                 "Бүх мэдээлэл устгах"
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/layout/Header.tsx",
-                            lineNumber: 67,
+                            lineNumber: 63,
                             columnNumber: 235
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/layout/Header.tsx",
-                    lineNumber: 65,
+                    lineNumber: 61,
                     columnNumber: 392
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/layout/Header.tsx",
-            lineNumber: 63,
+            lineNumber: 59,
             columnNumber: 30
         }, this);
         $[3] = clearStorage;
@@ -625,13 +619,13 @@ function Header() {
             className: "w-6 h-6"
         }, void 0, false, {
             fileName: "[project]/src/components/layout/Header.tsx",
-            lineNumber: 92,
+            lineNumber: 88,
             columnNumber: 27
         }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$menu$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Menu$3e$__["Menu"], {
             className: "w-6 h-6"
         }, void 0, false, {
             fileName: "[project]/src/components/layout/Header.tsx",
-            lineNumber: 92,
+            lineNumber: 88,
             columnNumber: 55
         }, this);
         $[9] = mobileMenuOpen;
@@ -650,7 +644,7 @@ function Header() {
             children: t4
         }, void 0, false, {
             fileName: "[project]/src/components/layout/Header.tsx",
-            lineNumber: 100,
+            lineNumber: 96,
             columnNumber: 10
         }, this);
         $[11] = mobileMenuOpen;
@@ -675,13 +669,13 @@ function Header() {
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/layout/Header.tsx",
-                    lineNumber: 110,
+                    lineNumber: 106,
                     columnNumber: 74
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/layout/Header.tsx",
-            lineNumber: 110,
+            lineNumber: 106,
             columnNumber: 10
         }, this);
         $[15] = t2;
@@ -711,7 +705,7 @@ function Header() {
                                         "aria-hidden": "true"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/layout/Header.tsx",
-                                        lineNumber: 122,
+                                        lineNumber: 118,
                                         columnNumber: 190
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -719,13 +713,13 @@ function Header() {
                                         children: item_0.label
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/layout/Header.tsx",
-                                        lineNumber: 122,
+                                        lineNumber: 118,
                                         columnNumber: 258
                                     }, this)
                                 ]
                             }, item_0.href, true, {
                                 fileName: "[project]/src/components/layout/Header.tsx",
-                                lineNumber: 120,
+                                lineNumber: 116,
                                 columnNumber: 47
                             }, this)
                     }["Header[navItems.map()]"]),
@@ -741,25 +735,25 @@ function Header() {
                                 "aria-hidden": "true"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/layout/Header.tsx",
-                                lineNumber: 125,
+                                lineNumber: 121,
                                 columnNumber: 142
                             }, this),
                             "Нэвтрэх / Бүртгүүлэх"
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/layout/Header.tsx",
-                        lineNumber: 123,
+                        lineNumber: 119,
                         columnNumber: 60
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/layout/Header.tsx",
-                lineNumber: 119,
+                lineNumber: 115,
                 columnNumber: 142
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/layout/Header.tsx",
-            lineNumber: 119,
+            lineNumber: 115,
             columnNumber: 28
         }, this);
         $[18] = mobileMenuOpen;
@@ -781,12 +775,12 @@ function Header() {
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/layout/Header.tsx",
-                lineNumber: 134,
+                lineNumber: 130,
                 columnNumber: 143
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/layout/Header.tsx",
-            lineNumber: 134,
+            lineNumber: 130,
             columnNumber: 10
         }, this);
         $[21] = t6;
@@ -813,14 +807,14 @@ function _HeaderNavItemsMap(item) {
                 "aria-hidden": "true"
             }, void 0, false, {
                 fileName: "[project]/src/components/layout/Header.tsx",
-                lineNumber: 144,
+                lineNumber: 140,
                 columnNumber: 201
             }, this),
             item.label
         ]
     }, item.href, true, {
         fileName: "[project]/src/components/layout/Header.tsx",
-        lineNumber: 144,
+        lineNumber: 140,
         columnNumber: 10
     }, this);
 }
@@ -1158,7 +1152,7 @@ const BADGE_DEFINITIONS = [
     {
         id: 'starter',
         name: 'Эхлэл дуусгагч',
-        description: '1-р сэдвийн викторин дуусгасан',
+        description: '1-р сэдвийн шалгуур дуусгасан',
         icon: '🎯',
         criteria: {
             type: 'section_complete',
@@ -1168,7 +1162,7 @@ const BADGE_DEFINITIONS = [
     {
         id: 'phishing_master',
         name: 'Фишинг ньтэрч',
-        description: '2-р сэдвийн викторинд 100% оноо авсан',
+        description: '2-р сэдвийн шалгуурд 100% оноо авсан',
         icon: '🎣',
         criteria: {
             type: 'perfect_score',
@@ -1188,7 +1182,7 @@ const BADGE_DEFINITIONS = [
     {
         id: 'vpn_expert',
         name: 'VPN эрдэмтэн',
-        description: '4-р сэдвийн викторин дуусгасан',
+        description: '4-р сэдвийн шалгуур дуусгасан',
         icon: '🛡️',
         criteria: {
             type: 'section_complete',
@@ -1198,7 +1192,7 @@ const BADGE_DEFINITIONS = [
     {
         id: 'mixed_champion',
         name: 'Халгас алдарт',
-        description: 'Хальгас викторинд 80%-аас дээш оноо авсан',
+        description: 'Хальгас шалгуурд 80%-аас дээш оноо авсан',
         icon: '🏆',
         criteria: {
             type: 'final_score',

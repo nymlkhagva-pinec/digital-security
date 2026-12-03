@@ -54,14 +54,14 @@ export const BADGE_DEFINITIONS = [
   {
     id: 'starter',
     name: 'Эхлэл дуусгагч',
-    description: '1-р сэдвийн викторин дуусгасан',
+    description: '1-р сэдвийн шалгуур дуусгасан',
     icon: '🎯',
     criteria: { type: 'section_complete', section: 'section1' },
   },
   {
     id: 'phishing_master',
     name: 'Фишинг ньтэрч',
-    description: '2-р сэдвийн викторинд 100% оноо авсан',
+    description: '2-р сэдвийн шалгуурд 100% оноо авсан',
     icon: '🎣',
     criteria: { type: 'perfect_score', section: 'section2' },
   },
@@ -75,14 +75,14 @@ export const BADGE_DEFINITIONS = [
   {
     id: 'vpn_expert',
     name: 'VPN эрдэмтэн',
-    description: '4-р сэдвийн викторин дуусгасан',
+    description: '4-р сэдвийн шалгуур дуусгасан',
     icon: '🛡️',
     criteria: { type: 'section_complete', section: 'section4' },
   },
   {
     id: 'mixed_champion',
     name: 'Халгас алдарт',
-    description: 'Хальгас викторинд 80%-аас дээш оноо авсан',
+    description: 'Хальгас шалгуурд 80%-аас дээш оноо авсан',
     icon: '🏆',
     criteria: { type: 'final_score', minScore: 80 },
   },

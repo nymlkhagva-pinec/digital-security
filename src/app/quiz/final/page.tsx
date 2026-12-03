@@ -90,13 +90,13 @@ export default function FinalQuizPage() {
         <div className="flex items-center justify-between">
           <Link href="/quiz" className="flex items-center gap-2 text-primary hover:underline">
             <ArrowLeft className="w-4 h-4" aria-hidden="true" />
-            Викторины жагсаалт
+            Шалгууруудын жагсаалт
           </Link>
         </div>
 
         <ResultsSummary
           sectionId="final"
-          sectionTitle="Хальгас викторин"
+          sectionTitle="Хольмог шалгуур"
           score={score}
           total={total}
           percentage={percentage}
@@ -137,7 +137,7 @@ export default function FinalQuizPage() {
       <div className="flex items-center justify-between">
         <Link href="/quiz" className="flex items-center gap-2 text-primary hover:underline">
           <ArrowLeft className="w-4 h-4" aria-hidden="true" />
-          Викторины жагсаалт
+          Шалгууруудын жагсаалт
         </Link>
         <div className="flex items-center gap-2">
           <Badge variant="info" size="sm">
@@ -153,7 +153,7 @@ export default function FinalQuizPage() {
 
       {/* Quiz Header */}
       <QuizHeader
-        sectionTitle="Хальгас викторин"
+        sectionTitle="Хольмог шалгуур"
         currentQuestion={currentIndex + 1}
         totalQuestions={questions.length}
         progress={progress}
@@ -191,7 +191,7 @@ export default function FinalQuizPage() {
             <Target className="w-5 h-5 text-primary" aria-hidden="true" />
           </div>
           <div className="text-sm text-gray-600 dark:text-gray-400">
-            <p className="font-medium text-gray-900 dark:text-gray-100">Хальгас викторин</p>
+            <p className="font-medium text-gray-900 dark:text-gray-100">Хольмог шалгуур</p>
             <p>Бүх 6 сэдэвтээс {FINAL_QUESTION_COUNT} санамсаргүй асуулт. Сэдэв бүрт үр дүн гаргагдана.</p>
           </div>
         </div>

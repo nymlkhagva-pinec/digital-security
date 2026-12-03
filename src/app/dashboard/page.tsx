@@ -125,18 +125,6 @@ export default function DashboardPage() {
             </div>
           </CardContent>
         </Card>
-
-        <Card variant="outlined" padding="md">
-          <CardContent className="flex items-center gap-4">
-            <div className="w-12 h-12 rounded-xl bg-primary-light dark:bg-primary/20 flex items-center justify-center">
-              <Award className="w-6 h-6 text-primary" aria-hidden="true" />
-            </div>
-            <div>
-              <p className="text-xl sm:text-2xl font-bold text-gray-900 dark:text-gray-100">{progress.earned}/9</p>
-              <p className="text-sm text-gray-600 dark:text-gray-400">Авсан знаг</p>
-            </div>
-          </CardContent>
-        </Card>
       </div>
 
       {/* Main Dashboard Cards */}
@@ -170,32 +158,6 @@ export default function DashboardPage() {
           ))}
         </div>
       </section>
-
-      {/* Recent Badges */}
-      {earnedBadges.length > 0 && (
-        <section aria-labelledby="recent-badges">
-          <div className="flex items-center justify-between mb-4">
-            <h2 id="recent-badges" className="text-xl sm:text-2xl font-bold text-gray-900 dark:text-gray-100">
-              Ажилласан знагууд
-            </h2>
-            <Link href="/progress">
-              <Button variant="ghost" size="sm">
-                Бүгдийг харах <ArrowRight className="w-4 h-4" aria-hidden="true" />
-              </Button>
-            </Link>
-          </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
-            {earnedBadges.slice(0, 5).map((badge) => (
-              <BadgeCard key={badge.id} badge={badge} size="sm" />
-            ))}
-            {earnedBadges.length > 5 && (
-              <Card variant="outlined" padding="md" className="flex items-center justify-center text-primary font-medium">
-                +{earnedBadges.length - 5} зэрэг
-              </Card>
-            )}
-          </div>
-        </section>
-      )}
 
       {/* Section Progress */}
       <section aria-labelledby="section-progress">

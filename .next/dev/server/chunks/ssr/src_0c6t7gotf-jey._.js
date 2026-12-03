@@ -109,7 +109,7 @@ function FinalQuizPage() {
                                 lineNumber: 92,
                                 columnNumber: 13
                             }, this),
-                            "Викторины жагсаалт"
+                            "Шалгууруудын жагсаалт"
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/quiz/final/page.tsx",
@@ -123,7 +123,7 @@ function FinalQuizPage() {
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$quiz$2f$ResultsSummary$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["ResultsSummary"], {
                     sectionId: "final",
-                    sectionTitle: "Хальгас викторин",
+                    sectionTitle: "Хольмог шалгуур",
                     score: score,
                     total: total,
                     percentage: percentage,
@@ -222,7 +222,7 @@ function FinalQuizPage() {
                                 lineNumber: 139,
                                 columnNumber: 11
                             }, this),
-                            "Викторины жагсаалт"
+                            "Шалгууруудын жагсаалт"
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/quiz/final/page.tsx",
@@ -270,7 +270,7 @@ function FinalQuizPage() {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$quiz$2f$QuizHeader$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["QuizHeader"], {
-                sectionTitle: "Хальгас викторин",
+                sectionTitle: "Хольмог шалгуур",
                 currentQuestion: currentIndex + 1,
                 totalQuestions: questions.length,
                 progress: progress,
@@ -335,7 +335,7 @@ function FinalQuizPage() {
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                     className: "font-medium text-gray-900 dark:text-gray-100",
-                                    children: "Хальгас викторин"
+                                    children: "Хольмог шалгуур"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/quiz/final/page.tsx",
                                     lineNumber: 194,
@@ -1105,7 +1105,7 @@ function QuizHeader({ sectionTitle, currentQuestion, totalQuestions, progress, s
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                children: "Хальгас викторин"
+                                children: "Хальгас шалгуур"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/quiz/QuizHeader.tsx",
                                 lineNumber: 32,
@@ -1456,7 +1456,7 @@ function ResultsSummary({ sectionId, sectionTitle, score, total, percentage, ans
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                         className: "text-gray-600 dark:text-gray-400",
                                         children: [
-                                            isFinal ? 'Хальгас викторин' : 'Сэдэвийн викторин',
+                                            isFinal ? 'Хальгас шалгуур' : 'Сэдэвийн шалгуур',
                                             " дууслаа"
                                         ]
                                     }, void 0, true, {
@@ -1779,7 +1779,7 @@ function ResultsSummary({ sectionId, sectionTitle, score, total, percentage, ans
                                 lineNumber: 152,
                                 columnNumber: 11
                             }, this),
-                            "Викторины жагсаалт"
+                            "Шалгууруудын жагсаалт"
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/quiz/ResultsSummary.tsx",
@@ -2647,7 +2647,7 @@ const BADGE_DEFINITIONS = [
     {
         id: 'starter',
         name: 'Эхлэл дуусгагч',
-        description: '1-р сэдвийн викторин дуусгасан',
+        description: '1-р сэдвийн шалгуур дуусгасан',
         icon: '🎯',
         criteria: {
             type: 'section_complete',
@@ -2657,7 +2657,7 @@ const BADGE_DEFINITIONS = [
     {
         id: 'phishing_master',
         name: 'Фишинг ньтэрч',
-        description: '2-р сэдвийн викторинд 100% оноо авсан',
+        description: '2-р сэдвийн шалгуурд 100% оноо авсан',
         icon: '🎣',
         criteria: {
             type: 'perfect_score',
@@ -2677,7 +2677,7 @@ const BADGE_DEFINITIONS = [
     {
         id: 'vpn_expert',
         name: 'VPN эрдэмтэн',
-        description: '4-р сэдвийн викторин дуусгасан',
+        description: '4-р сэдвийн шалгуур дуусгасан',
         icon: '🛡️',
         criteria: {
             type: 'section_complete',
@@ -2687,7 +2687,7 @@ const BADGE_DEFINITIONS = [
     {
         id: 'mixed_champion',
         name: 'Халгас алдарт',
-        description: 'Хальгас викторинд 80%-аас дээш оноо авсан',
+        description: 'Хальгас шалгуурд 80%-аас дээш оноо авсан',
         icon: '🏆',
         criteria: {
             type: 'final_score',

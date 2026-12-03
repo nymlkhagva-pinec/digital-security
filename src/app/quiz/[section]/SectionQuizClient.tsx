@@ -85,7 +85,7 @@ function SectionQuizContent({ sectionId }: SectionQuizClientProps) {
           <Link href="/quiz">
             <Button variant="primary">
               <ArrowLeft className="w-4 h-4 mr-2" aria-hidden="true" />
-              Викторины жагсаалт буцах
+              Шалгууруудын жагсаалт
             </Button>
           </Link>
         </Card>
@@ -123,7 +123,7 @@ function SectionQuizContent({ sectionId }: SectionQuizClientProps) {
         <div className="flex items-center justify-between">
           <Link href="/quiz" className="flex items-center gap-2 text-primary hover:underline">
             <ArrowLeft className="w-4 h-4" aria-hidden="true" />
-            Викторины жагсаалт
+            Шалгууруудын жагсаалт
           </Link>
         </div>
 
@@ -169,7 +169,7 @@ function SectionQuizContent({ sectionId }: SectionQuizClientProps) {
       <div className="flex items-center justify-between">
         <Link href="/quiz" className="flex items-center gap-2 text-primary hover:underline">
           <ArrowLeft className="w-4 h-4" aria-hidden="true" />
-          Викторины жагсаалт
+          Шалгууруудын жагсаалт
         </Link>
         <div className="flex items-center gap-2">
           <Badge variant="info" size="sm">

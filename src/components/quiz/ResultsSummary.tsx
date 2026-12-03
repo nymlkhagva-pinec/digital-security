@@ -57,7 +57,7 @@ export function ResultsSummary({
               {sectionTitle}
             </h2>
             <p className="text-gray-600 dark:text-gray-400">
-              {isFinal ? 'Хальгас викторин' : 'Сэдэвийн викторин'} дууслаа
+              {isFinal ? 'Хальгас шалгуур' : 'Сэдэвийн шалгуур'} дууслаа
             </p>
           </div>
         </div>
@@ -150,7 +150,7 @@ export function ResultsSummary({
 
         <Button variant="ghost" onClick={onBackToList} className="flex-1 sm:flex-none">
           <ArrowLeft className="w-4 h-4 mr-2" aria-hidden="true" />
-          Викторины жагсаалт
+          Шалгууруудын жагсаалт
         </Button>
       </div>
 

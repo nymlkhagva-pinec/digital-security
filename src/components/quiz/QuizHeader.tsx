@@ -29,7 +29,7 @@ export function QuizHeader({
         {showTarget && (
           <div className="flex items-center gap-2 text-sm text-primary">
             <Target className="w-4 h-4" aria-hidden="true" />
-            <span>Хальгас викторин</span>
+            <span>Хальгас шалгуур</span>
           </div>
         )}
       </div>

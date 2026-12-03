@@ -169,7 +169,7 @@ function SectionQuizContent({ sectionId }) {
                                     lineNumber: 87,
                                     columnNumber: 15
                                 }, this),
-                                "Викторины жагсаалт буцах"
+                                "Шалгууруудын жагсаалт"
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/quiz/[section]/SectionQuizClient.tsx",
@@ -235,7 +235,7 @@ function SectionQuizContent({ sectionId }) {
                                 lineNumber: 125,
                                 columnNumber: 13
                             }, this),
-                            "Викторины жагсаалт"
+                            "Шалгууруудын жагсаалт"
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/quiz/[section]/SectionQuizClient.tsx",
@@ -347,7 +347,7 @@ function SectionQuizContent({ sectionId }) {
                                 lineNumber: 171,
                                 columnNumber: 11
                             }, this),
-                            "Викторины жагсаалт"
+                            "Шалгууруудын жагсаалт"
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/quiz/[section]/SectionQuizClient.tsx",
@@ -740,14 +740,14 @@ function MultiSelectOption({ option, index, isSelected, onToggle, disabled, isCo
     const isRightAnswer = showResult && isCorrect;
     const baseClasses = `
     w-full text-left p-3 sm:p-4 rounded-xl border-2 transition-all duration-200 text-sm sm:text-base
-    focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2
-    disabled:opacity-50 disabled:cursor-not-allowed
+    focus-within:ring-2 focus-within:ring-primary focus-within:ring-offset-2
+    ${disabled ? 'opacity-75 cursor-not-allowed' : 'cursor-pointer'}
   `;
     let variantClasses = '';
     if (showResult) {
         if (isRightAnswer) {
             variantClasses = 'bg-green-50 dark:bg-green-900/20 border-green-400 dark:border-green-600';
-        } else if (isUserAnswer) {
+        } else if (isUserAnswer && !isRightAnswer) {
             variantClasses = 'bg-red-50 dark:bg-red-900/20 border-red-400 dark:border-red-600';
         } else {
             variantClasses = 'bg-gray-50 dark:bg-gray-800 border-gray-200 dark:border-gray-700';
@@ -758,75 +758,74 @@ function MultiSelectOption({ option, index, isSelected, onToggle, disabled, isCo
         variantClasses = 'bg-white dark:bg-gray-800 border-gray-200 dark:border-gray-700 hover:border-primary/50 hover:bg-primary/5';
     }
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-        className: `${baseClasses} ${variantClasses} cursor-pointer`,
+        className: `${baseClasses} ${variantClasses} flex items-start gap-3`,
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "flex items-center gap-3",
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "flex-shrink-0 relative w-6 h-6",
-                        children: showResult ? isRightAnswer ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$square$2d$check$2d$big$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__CheckSquare$3e$__["CheckSquare"], {
-                            className: "w-6 h-6 text-green-500",
-                            "aria-hidden": "true"
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/quiz/MultiSelectOption.tsx",
-                            lineNumber: 56,
-                            columnNumber: 15
-                        }, this) : isUserAnswer ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$square$2d$x$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__XSquare$3e$__["XSquare"], {
-                            className: "w-6 h-6 text-red-500",
-                            "aria-hidden": "true"
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/quiz/MultiSelectOption.tsx",
-                            lineNumber: 58,
-                            columnNumber: 15
-                        }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$square$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Square$3e$__["Square"], {
-                            className: "w-6 h-6 text-gray-400",
-                            "aria-hidden": "true"
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/quiz/MultiSelectOption.tsx",
-                            lineNumber: 60,
-                            columnNumber: 15
-                        }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: `w-6 h-6 rounded border-2 flex items-center justify-center transition-colors ${isSelected ? 'border-primary bg-primary' : 'border-gray-300 dark:border-gray-600'}`,
-                            children: isSelected && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$check$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Check$3e$__["Check"], {
-                                className: "w-3.5 h-3.5 text-white",
-                                "aria-hidden": "true"
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/quiz/MultiSelectOption.tsx",
-                                lineNumber: 68,
-                                columnNumber: 30
-                            }, this)
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/quiz/MultiSelectOption.tsx",
-                            lineNumber: 63,
-                            columnNumber: 13
-                        }, this)
+                className: "flex-shrink-0 relative w-5 h-5 mt-0.5",
+                children: showResult ? isRightAnswer ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$square$2d$check$2d$big$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__CheckSquare$3e$__["CheckSquare"], {
+                    className: "w-5 h-5 text-green-500",
+                    "aria-hidden": "true"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/quiz/MultiSelectOption.tsx",
+                    lineNumber: 55,
+                    columnNumber: 13
+                }, this) : isUserAnswer ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$square$2d$x$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__XSquare$3e$__["XSquare"], {
+                    className: "w-5 h-5 text-red-500",
+                    "aria-hidden": "true"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/quiz/MultiSelectOption.tsx",
+                    lineNumber: 57,
+                    columnNumber: 13
+                }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$square$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Square$3e$__["Square"], {
+                    className: "w-5 h-5 text-gray-400",
+                    "aria-hidden": "true"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/quiz/MultiSelectOption.tsx",
+                    lineNumber: 59,
+                    columnNumber: 13
+                }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: `w-5 h-5 rounded border-2 flex items-center justify-center transition-colors ${isSelected ? 'border-primary bg-primary' : 'border-gray-300 dark:border-gray-600'}`,
+                    children: isSelected && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$check$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Check$3e$__["Check"], {
+                        className: "w-3 h-3 text-white",
+                        "aria-hidden": "true"
                     }, void 0, false, {
                         fileName: "[project]/src/components/quiz/MultiSelectOption.tsx",
-                        lineNumber: 53,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                        className: "flex-1 text-gray-900 dark:text-gray-100 leading-relaxed",
-                        children: option
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/quiz/MultiSelectOption.tsx",
-                        lineNumber: 74,
-                        columnNumber: 9
-                    }, this),
-                    showResult && isRightAnswer && !isUserAnswer && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                        className: "px-2 py-1 text-xs font-medium text-green-700 dark:text-green-300 bg-green-100 dark:bg-green-900/30 rounded-full",
-                        children: "Зөв"
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/quiz/MultiSelectOption.tsx",
-                        lineNumber: 80,
-                        columnNumber: 11
+                        lineNumber: 67,
+                        columnNumber: 28
                     }, this)
-                ]
-            }, void 0, true, {
+                }, void 0, false, {
+                    fileName: "[project]/src/components/quiz/MultiSelectOption.tsx",
+                    lineNumber: 62,
+                    columnNumber: 11
+                }, this)
+            }, void 0, false, {
                 fileName: "[project]/src/components/quiz/MultiSelectOption.tsx",
-                lineNumber: 51,
+                lineNumber: 52,
                 columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                className: "flex-1 text-gray-900 dark:text-gray-100 leading-relaxed",
+                children: option
+            }, void 0, false, {
+                fileName: "[project]/src/components/quiz/MultiSelectOption.tsx",
+                lineNumber: 73,
+                columnNumber: 7
+            }, this),
+            showResult && isRightAnswer && !isUserAnswer && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                className: "px-2 py-0.5 text-xs font-medium text-green-700 dark:text-green-300 bg-green-100 dark:bg-green-900/30 rounded-full flex-shrink-0",
+                children: "Зөв"
+            }, void 0, false, {
+                fileName: "[project]/src/components/quiz/MultiSelectOption.tsx",
+                lineNumber: 79,
+                columnNumber: 9
+            }, this),
+            showResult && isUserAnswer && !isRightAnswer && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                className: "px-2 py-0.5 text-xs font-medium text-red-700 dark:text-red-300 bg-red-100 dark:bg-red-900/30 rounded-full flex-shrink-0",
+                children: "Буруу"
+            }, void 0, false, {
+                fileName: "[project]/src/components/quiz/MultiSelectOption.tsx",
+                lineNumber: 84,
+                columnNumber: 9
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
                 type: "checkbox",
@@ -837,7 +836,7 @@ function MultiSelectOption({ option, index, isSelected, onToggle, disabled, isCo
                 "aria-label": `Сонгох: ${option}`
             }, void 0, false, {
                 fileName: "[project]/src/components/quiz/MultiSelectOption.tsx",
-                lineNumber: 85,
+                lineNumber: 89,
                 columnNumber: 7
             }, this)
         ]
@@ -989,42 +988,29 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$C
 function QuestionCard({ question, userAnswer, onAnswerChange, showFeedback, isSubmitted, questionNumber }) {
     const isAnswered = userAnswer !== null && userAnswer !== undefined;
     const isMultiSelect = question.type === 'multi_select';
+    // Use shuffled options if available, otherwise fall back to original
+    const displayOptions = question.shuffledOptions ?? question.options ?? [];
+    // Get the correct answer for display (uses correctIndexMap for shuffled)
+    const correctForDisplay = question.correctIndexMap ?? question.correct;
     const isCorrect = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"])(()=>{
         if (!isSubmitted || userAnswer === null || userAnswer === undefined) return null;
+        const correct = correctForDisplay;
         if (question.type === 'true_false') {
-            return userAnswer === question.correct;
+            return userAnswer === correct;
         }
         if (isMultiSelect) {
-            const correctArray = Array.isArray(question.correct) ? question.correct : [];
+            const correctArray = Array.isArray(correct) ? correct : [];
             const answerArray = Array.isArray(userAnswer) ? userAnswer : [];
             if (answerArray.length !== correctArray.length) return false;
-            return answerArray.every((ans, idx)=>ans === correctArray[idx]);
+            return answerArray.every((ans)=>correctArray.includes(ans)) && correctArray.every((c)=>answerArray.includes(c));
         }
-        return userAnswer === question.correct;
+        return userAnswer === correct;
     }, [
         isSubmitted,
         userAnswer,
-        question
-    ]);
-    const shuffledOptions = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"])(()=>{
-        if (!question.options) return [];
-        // For true_false, keep order (True/False)
-        if (question.type === 'true_false') {
-            return question.options.map((opt, idx)=>({
-                    text: opt,
-                    originalIndex: idx
-                }));
-        }
-        // For other types, we need to know the shuffled order
-        // This should match the shuffle done in useQuiz
-        // For now, return original order - the actual shuffle happens in useQuiz
-        return question.options.map((opt, idx)=>({
-                text: opt,
-                originalIndex: idx
-            }));
-    }, [
-        question.options,
-        question.type
+        correctForDisplay,
+        question.type,
+        isMultiSelect
     ]);
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Card$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Card"], {
         variant: "elevated",
@@ -1041,7 +1027,7 @@ function QuestionCard({ question, userAnswer, onAnswerChange, showFeedback, isSu
                             children: questionNumber
                         }, void 0, false, {
                             fileName: "[project]/src/components/quiz/QuestionCard.tsx",
-                            lineNumber: 75,
+                            lineNumber: 61,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1052,7 +1038,7 @@ function QuestionCard({ question, userAnswer, onAnswerChange, showFeedback, isSu
                                     children: question.question
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/quiz/QuestionCard.tsx",
-                                    lineNumber: 79,
+                                    lineNumber: 65,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1060,29 +1046,28 @@ function QuestionCard({ question, userAnswer, onAnswerChange, showFeedback, isSu
                                     children: [
                                         "Слайд #",
                                         question.slideRef,
-                                        " - ",
-                                        question.type.replace('_', ' ')
+                                        isMultiSelect && ' — Олон хариулт сонгох'
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/quiz/QuestionCard.tsx",
-                                    lineNumber: 82,
+                                    lineNumber: 68,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/quiz/QuestionCard.tsx",
-                            lineNumber: 78,
+                            lineNumber: 64,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/quiz/QuestionCard.tsx",
-                    lineNumber: 74,
+                    lineNumber: 60,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "space-y-3",
-                    role: "radiogroup",
+                    className: "space-y-2.5 sm:space-y-3",
+                    role: isMultiSelect ? 'group' : 'radiogroup',
                     "aria-label": "Хариултын сонголтууд",
                     children: [
                         question.type === 'true_false' && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
@@ -1093,11 +1078,11 @@ function QuestionCard({ question, userAnswer, onAnswerChange, showFeedback, isSu
                                     isSelected: userAnswer === true,
                                     onSelect: ()=>onAnswerChange(true),
                                     disabled: isSubmitted,
-                                    isCorrect: isSubmitted ? question.correct === true : undefined,
+                                    isCorrect: isSubmitted ? correctForDisplay === true : undefined,
                                     userAnswer: isSubmitted && typeof userAnswer === 'boolean' ? userAnswer : undefined
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/quiz/QuestionCard.tsx",
-                                    lineNumber: 92,
+                                    lineNumber: 79,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$quiz$2f$OptionButton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["OptionButton"], {
@@ -1106,23 +1091,27 @@ function QuestionCard({ question, userAnswer, onAnswerChange, showFeedback, isSu
                                     isSelected: userAnswer === false,
                                     onSelect: ()=>onAnswerChange(false),
                                     disabled: isSubmitted,
-                                    isCorrect: isSubmitted ? question.correct === false : undefined,
+                                    isCorrect: isSubmitted ? correctForDisplay === false : undefined,
                                     userAnswer: isSubmitted && typeof userAnswer === 'boolean' ? userAnswer : undefined
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/quiz/QuestionCard.tsx",
-                                    lineNumber: 101,
+                                    lineNumber: 88,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/quiz/QuestionCard.tsx",
-                            lineNumber: 91,
+                            lineNumber: 78,
                             columnNumber: 13
                         }, this),
-                        question.type === 'multi_select' && question.options && question.options.map((option, idx)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$quiz$2f$MultiSelectOption$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["MultiSelectOption"], {
+                        question.type === 'multi_select' && displayOptions.length > 0 && displayOptions.map((option, idx)=>{
+                            const correctArray = Array.isArray(correctForDisplay) ? correctForDisplay : [];
+                            const isOptionCorrect = correctArray.includes(idx);
+                            const isSelected = Array.isArray(userAnswer) && userAnswer.includes(idx);
+                            return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$quiz$2f$MultiSelectOption$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["MultiSelectOption"], {
                                 option: option,
                                 index: idx,
-                                isSelected: Array.isArray(userAnswer) && userAnswer.includes(idx),
+                                isSelected: isSelected,
                                 onToggle: (checked)=>{
                                     const current = Array.isArray(userAnswer) ? userAnswer : [];
                                     const next = checked ? [
@@ -1132,73 +1121,71 @@ function QuestionCard({ question, userAnswer, onAnswerChange, showFeedback, isSu
                                     onAnswerChange(next);
                                 },
                                 disabled: isSubmitted,
-                                isCorrect: isSubmitted ? Array.isArray(question.correct) ? question.correct.includes(idx) : false : undefined,
-                                userAnswer: isSubmitted && Array.isArray(userAnswer) ? userAnswer.includes(idx) : undefined
+                                isCorrect: isSubmitted ? isOptionCorrect : undefined,
+                                userAnswer: isSubmitted && Array.isArray(userAnswer) ? isSelected : undefined
                             }, idx, false, {
                                 fileName: "[project]/src/components/quiz/QuestionCard.tsx",
-                                lineNumber: 115,
-                                columnNumber: 15
-                            }, this)),
-                        question.type !== 'true_false' && question.type !== 'multi_select' && question.options && question.options.map((option, idx)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$quiz$2f$OptionButton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["OptionButton"], {
+                                lineNumber: 107,
+                                columnNumber: 17
+                            }, this);
+                        }),
+                        question.type !== 'true_false' && question.type !== 'multi_select' && displayOptions.length > 0 && displayOptions.map((option, idx)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$quiz$2f$OptionButton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["OptionButton"], {
                                 option: option,
                                 value: idx,
                                 isSelected: userAnswer === idx,
                                 onSelect: ()=>onAnswerChange(idx),
                                 disabled: isSubmitted,
-                                isCorrect: isSubmitted ? question.correct === idx : undefined,
+                                isCorrect: isSubmitted ? correctForDisplay === idx : undefined,
                                 userAnswer: isSubmitted && typeof userAnswer === 'number' ? userAnswer : undefined
                             }, idx, false, {
                                 fileName: "[project]/src/components/quiz/QuestionCard.tsx",
-                                lineNumber: 136,
+                                lineNumber: 129,
                                 columnNumber: 15
                             }, this))
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/quiz/QuestionCard.tsx",
-                    lineNumber: 89,
+                    lineNumber: 76,
                     columnNumber: 9
                 }, this),
                 showFeedback && isSubmitted && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$quiz$2f$Feedback$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Feedback"], {
                     isCorrect: isCorrect === true,
                     explanation: question.explanation,
                     slideRef: question.slideRef,
-                    correctAnswer: question.correct,
-                    options: question.options,
+                    correctAnswer: correctForDisplay,
+                    options: displayOptions,
                     userAnswer: userAnswer,
                     type: question.type
                 }, void 0, false, {
                     fileName: "[project]/src/components/quiz/QuestionCard.tsx",
-                    lineNumber: 152,
+                    lineNumber: 145,
                     columnNumber: 11
                 }, this),
                 isAnswered && !isSubmitted && !showFeedback && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                    className: "text-center text-sm text-primary bg-primary/5 rounded-lg p-3",
-                    children: [
-                        "👍",
-                        ' Хариулт сонгогдлоо. Дараагийн асуулт руу явах эсвэл "Боловсруулах" товчийг дарна уу.'
-                    ]
-                }, void 0, true, {
+                    className: "text-center text-xs sm:text-sm text-primary bg-primary/5 rounded-lg p-2.5 sm:p-3",
+                    children: '👍 Хариулт сонгогдлоо. Дараагийн асуулт руу явах эсвэл "Боловсруулах" товчийг дарна уу.'
+                }, void 0, false, {
                     fileName: "[project]/src/components/quiz/QuestionCard.tsx",
-                    lineNumber: 165,
+                    lineNumber: 158,
                     columnNumber: 11
                 }, this),
                 !isAnswered && !isSubmitted && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                    className: "text-center text-sm text-gray-500 dark:text-gray-400 py-3",
-                    children: "Хариултыг сонгоно уу"
+                    className: "text-center text-xs sm:text-sm text-gray-500 dark:text-gray-400 py-2 sm:py-3",
+                    children: isMultiSelect ? 'Нэг эсвэл хэд хэдэн хариулт сонгоно уу' : 'Хариултыг сонгоно уу'
                 }, void 0, false, {
                     fileName: "[project]/src/components/quiz/QuestionCard.tsx",
-                    lineNumber: 171,
+                    lineNumber: 164,
                     columnNumber: 11
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/quiz/QuestionCard.tsx",
-            lineNumber: 72,
+            lineNumber: 58,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/quiz/QuestionCard.tsx",
-        lineNumber: 71,
+        lineNumber: 57,
         columnNumber: 5
     }, this);
 }
@@ -1244,7 +1231,7 @@ function QuizHeader({ sectionTitle, currentQuestion, totalQuestions, progress, s
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                children: "Хальгас викторин"
+                                children: "Хальгас шалгуур"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/quiz/QuizHeader.tsx",
                                 lineNumber: 32,
@@ -1595,7 +1582,7 @@ function ResultsSummary({ sectionId, sectionTitle, score, total, percentage, ans
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                         className: "text-gray-600 dark:text-gray-400",
                                         children: [
-                                            isFinal ? 'Хальгас викторин' : 'Сэдэвийн викторин',
+                                            isFinal ? 'Хальгас шалгуур' : 'Сэдэвийн шалгуур',
                                             " дууслаа"
                                         ]
                                     }, void 0, true, {
@@ -1918,7 +1905,7 @@ function ResultsSummary({ sectionId, sectionTitle, score, total, percentage, ans
                                 lineNumber: 152,
                                 columnNumber: 11
                             }, this),
-                            "Викторины жагсаалт"
+                            "Шалгууруудын жагсаалт"
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/quiz/ResultsSummary.tsx",
@@ -2126,15 +2113,18 @@ function ResultsSummary({ sectionId, sectionTitle, score, total, percentage, ans
 }
 function checkAnswer(question, userAnswer) {
     if (userAnswer === null || userAnswer === undefined) return false;
+    // Use shuffled correct index map if available (for shuffled questions)
+    const correctForDisplay = question.correctIndexMap ?? question.correct;
     if (question.type === 'true_false') {
-        return userAnswer === question.correct;
+        return userAnswer === correctForDisplay;
     }
     if (question.type === 'multi_select') {
-        if (!Array.isArray(userAnswer) || !Array.isArray(question.correct)) return false;
-        if (userAnswer.length !== question.correct.length) return false;
-        return userAnswer.every((ans, idx)=>ans === question.correct[idx]);
+        const correctArray = Array.isArray(correctForDisplay) ? correctForDisplay : [];
+        const answerArray = Array.isArray(userAnswer) ? userAnswer : [];
+        if (answerArray.length !== correctArray.length) return false;
+        return answerArray.every((ans)=>correctArray.includes(ans)) && correctArray.every((c)=>answerArray.includes(c));
     }
-    return userAnswer === question.correct;
+    return userAnswer === correctForDisplay;
 }
 }),"[project]/src/components/ui/Badge.tsx [app-ssr] (ecmascript)",((__turbopack_context__) => {
 
@@ -2783,7 +2773,7 @@ const BADGE_DEFINITIONS = [
     {
         id: 'starter',
         name: 'Эхлэл дуусгагч',
-        description: '1-р сэдвийн викторин дуусгасан',
+        description: '1-р сэдвийн шалгуур дуусгасан',
         icon: '🎯',
         criteria: {
             type: 'section_complete',
@@ -2793,7 +2783,7 @@ const BADGE_DEFINITIONS = [
     {
         id: 'phishing_master',
         name: 'Фишинг ньтэрч',
-        description: '2-р сэдвийн викторинд 100% оноо авсан',
+        description: '2-р сэдвийн шалгуурд 100% оноо авсан',
         icon: '🎣',
         criteria: {
             type: 'perfect_score',
@@ -2813,7 +2803,7 @@ const BADGE_DEFINITIONS = [
     {
         id: 'vpn_expert',
         name: 'VPN эрдэмтэн',
-        description: '4-р сэдвийн викторин дуусгасан',
+        description: '4-р сэдвийн шалгуур дуусгасан',
         icon: '🛡️',
         criteria: {
             type: 'section_complete',
@@ -2823,7 +2813,7 @@ const BADGE_DEFINITIONS = [
     {
         id: 'mixed_champion',
         name: 'Халгас алдарт',
-        description: 'Хальгас викторинд 80%-аас дээш оноо авсан',
+        description: 'Хальгас шалгуурд 80%-аас дээш оноо авсан',
         icon: '🏆',
         criteria: {
             type: 'final_score',

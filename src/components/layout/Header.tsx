@@ -7,11 +7,10 @@ import { Shield, Menu, X, User, BookOpen, Target, Sparkles, Wrench, Book, Award,
 
 const navItems = [
   { href: '/dashboard', label: 'Дэшборд', icon: BookOpen },
-  { href: '/quiz', label: 'Викторин', icon: Target },
-  { href: '/study', label: 'Сургалт', icon: Sparkles },
+  { href: '/quiz', label: 'Шалгуур', icon: Target },
+  { href: '/study', label: 'Сурах', icon: Sparkles },
   { href: '/tools', label: 'Хэрэгсэл', icon: Wrench },
-  { href: '/glossary', label: 'Товчоон', icon: Book },
-  { href: '/progress', label: 'Эрдэмтэн', icon: Award },
+  { href: '/glossary', label: 'Толь бичиг', icon: Book },
 ];
 
 export function Header() {
