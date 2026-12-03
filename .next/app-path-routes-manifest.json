@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/dashboard/page": "/dashboard",
+  "/favicon.ico/route": "/favicon.ico",
+  "/glossary/page": "/glossary",
+  "/page": "/",
+  "/progress/page": "/progress",
+  "/quiz/[section]/page": "/quiz/[section]",
+  "/quiz/final/page": "/quiz/final",
+  "/quiz/page": "/quiz",
+  "/study/page": "/study",
+  "/tools/page": "/tools"
+}

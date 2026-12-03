@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/glossary/page": "app/glossary/page.js",
+  "/page": "app/page.js",
+  "/progress/page": "app/progress/page.js",
+  "/quiz/[section]/page": "app/quiz/[section]/page.js",
+  "/quiz/final/page": "app/quiz/final/page.js",
+  "/quiz/page": "app/quiz/page.js",
+  "/study/page": "app/study/page.js",
+  "/tools/page": "app/tools/page.js"
+}

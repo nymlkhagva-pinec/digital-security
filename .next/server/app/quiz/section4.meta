@@ -1,0 +1,41 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/76b70a1dbe058eb5-s.p.1y4-pdgsjb-pw.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/quiz/layout,_N_T_/quiz/[section]/layout,_N_T_/quiz/[section]/page,_N_T_/quiz/section4"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/quiz/$d$section/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 114752,
+    "slots": {
+      "children": {
+        "hints": 114784,
+        "slots": {
+          "children": {
+            "hints": 114784,
+            "slots": {
+              "children": {
+                "hints": 114848,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/371b03cac0f3f7246c06951ef873d0f15ae756de8b0c1187675525612b6fb0a2/$/quiz/section4",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/quiz/[section]/page"
+    },
+    "isFallback": false
+  }
+}
