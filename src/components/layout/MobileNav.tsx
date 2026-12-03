@@ -11,7 +11,6 @@ const navItems = [
   { href: '/study', label: 'Сурах', icon: Sparkles },
   { href: '/tools', label: 'Хэрэгсэл', icon: Wrench },
   { href: '/glossary', label: 'Толь бичиг', icon: Book },
-  ,
 ];
 
 function MobileNavContent() {
